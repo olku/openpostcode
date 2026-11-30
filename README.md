@@ -1,8 +1,24 @@
+## OpenPostcode stopt
+
+In drieënhalf jaar is OpenPostcode flink gegroeid. Bijna 25.000 unieke applicaties en websites gebruiken inmiddels dagelijks deze API.
+
+Daar ben ik trots op. Ik heb het met plezier gebouwd en besteed nog steeds tijd aan onderhoud, en aan het actualiseren en waarborgen van de kwaliteit van de data. Tegelijk kost het draaiend houden van zo'n groeiende dienst in toenemende mate geld voor hosting.
+
+Ieder jaar zijn er een paar bescheiden donaties, en die steun waardeer ik enorm. Onder de gebruikers zitten ook grote commerciële partijen die de API intensief gebruiken, maar niets bijdragen. Dat mag, het is tenslotte een gratis dienst. Maar het maakt de rekensom er niet beter op.
+
+Ik hoopte dat vrijwillige bijdragen voldoende zouden zijn om gewoon de kosten te dekken, maar ik leg er elk jaar geld op toe. Na drieënhalf jaar vind ik het daarom tijd om te stoppen: over een maand, per 1 januari 2027, gaat OpenPostcode offline.
+
+Draait jouw website of app op deze API? Zoek dan op tijd een alternatief, dan kom je niet voor verrassingen te staan.
+
+Aan iedereen die OpenPostcode heeft gebruikt: bedankt.
+
+
 # Open Nederlandse Postcode API v2
 
 [Open Postcode](https://openpostcode.nl) is een API voor het opzoeken van Nederlandse adressen op basis van postcode, huisnummer, straat, plaats of coordinaten. De API is gratis te gebruiken en vereist geen registratie of API-key.
 
 Alle voorbeelden gebruiken de versie 2 API. De basis-URL is `https://openpostcode.nl`; gebruik daarachter de paden die hieronder staan.
+
 
 ## Algemene eigenschappen
 
